@@ -1,0 +1,29 @@
+[general]
+articles_per_feed = 5
+
+[ollama]
+model = "qwen2.5:7b"
+
+[[feeds]]
+name = "Hacker News"
+url = "https://news.ycombinator.com/rss"
+
+[[feeds]]
+name = "Zenn"
+url = "https://zenn.dev/feed"
+
+[[feeds]]
+name = "日経クロステック"
+url = "https://xtech.nikkei.com/rss/index.rdf"
+
+[[feeds]]
+name = "TechCrunch Japan"
+url = "https://jp.techcrunch.com/feed/"
+
+[[feeds]]
+name = "The Verge"
+url = "https://www.theverge.com/rss/index.xml"
+
+[[feeds]]
+name = "Ars Technica"
+url = "https://feeds.arstechnica.com/arstechnica/index"
